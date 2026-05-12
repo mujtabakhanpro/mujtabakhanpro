@@ -10,18 +10,14 @@ I'm a dedicated **10th-grade student** and an aspiring **Full Stack Developer**.
 - 🎯 **Goal:** To build scalable web and mobile applications that solve real-world problems.
 
 ### 🛠️ Tech Stack & Skills
-- **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB
-- **Tools:** Git, GitHub, VS Code
+![HTML5](https://shields.io) ![CSS3](https://shields.io) ![JavaScript](https://shields.io) ![React](https://shields.io) ![NodeJS](https://shields.io) ![Express.js](https://shields.io) ![MongoDB](https://shields.io)
 
-### 📂 Current Focus
-- 🏗️ Building my [Learning Journey Repository](https://github.com)
-- ⚡ Deepening my knowledge of React hooks and REST APIs.
+### 📊 GitHub Stats
+![Mujtaba's GitHub stats](https://vercel.app)
 
 ### 📫 Connect with Me
-- 💼 **LinkedIn:** [Your LinkedIn Profile Link]
-- 📧 **Email:** [Your Email Address]
+- 💼 **LinkedIn:** [linkedin.com/in/mujtabakhanpro](https://linkedin.com)
+- 📧 **Email:** [themujtaalikhan@gmail.com](mailto:themujtaalikhan@gmail.com)
 
 ---
 *"Consistency is the key to mastering code."*
