@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Mujtaba Ali Khan (@mujtabakhanpro)
 
-<!--
-**mujtabakhanpro/mujtabakhanpro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a dedicated **10th-grade student** and an aspiring **Full Stack Developer**. I am currently mastering the **MERN Stack** (Modern Web and App Development) at **Saylani Mass IT Training (SMIT)**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Journey
+- 🎓 **Education:** 10th Class Student
+- 💻 **Learning at:** Saylani MIT (SMIT)
+- 🎯 **Goal:** To build scalable web and mobile applications that solve real-world problems.
+
+### 🛠️ Tech Stack & Skills
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Tools:** Git, GitHub, VS Code
+
+### 📂 Current Focus
+- 🏗️ Building my [Learning Journey Repository](https://github.com)
+- ⚡ Deepening my knowledge of React hooks and REST APIs.
+
+### 📫 Connect with Me
+- 💼 **LinkedIn:** [Your LinkedIn Profile Link]
+- 📧 **Email:** [Your Email Address]
+
+---
+*"Consistency is the key to mastering code."*
