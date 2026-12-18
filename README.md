@@ -4,7 +4,7 @@
 
 <table width="100%" style="display: table; width: 100%;" border="1" bordercolor="#1E293B" bgcolor="#0B0F14" cellpadding="8" cellspacing="0">
   <tr>
-    <td width="100%" align="left" bgcolor="#0B0F14" bordercolor="#1E293B">
+    <td width="500%" align="left" bgcolor="#0B0F14" bordercolor="#1E293B">
       <h2>Hi, I'm Mujtaba Ali Khan 👋</h2>
       <p><strong>@mujtabakhanpro · 10th-Grade Student · Full-Stack Web &amp; App Development Trainee</strong></p>
       <p><em>Turning ideas into working projects, with AI as part of my toolkit.</em></p>
